@@ -1,0 +1,8 @@
+checks:
+  - name: asset-sheet-template
+    run: "python3 code/check_shotlist.py outcome/fixtures/shotlist.json"
+    expect_stdout: "OK"
+rubric:
+  - "Asset sheets approved before scenes."
+  - "Each scene has 2-4 takes."
+  - "Transitions match pose/size and continue the move."

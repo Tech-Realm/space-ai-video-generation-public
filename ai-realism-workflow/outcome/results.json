@@ -1,0 +1,87 @@
+{
+  "1.0.0": {
+    "at": "2026-12-04",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 0.11
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T10:10:37",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "codex",
+        "run": "r_829b481e35",
+        "secs": 0.04
+      },
+      {
+        "at": "2026-12-04T17:56:00",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "codex",
+        "run": "r_d747223739",
+        "secs": 0.08
+      },
+      {
+        "at": "2026-12-04T17:56:00",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "codex",
+        "run": "r_fa49711343",
+        "secs": 0.1
+      },
+      {
+        "at": "2026-12-04T17:56:01",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "codex",
+        "run": "r_015ce44e1c",
+        "secs": 0.08
+      },
+      {
+        "at": "2026-12-04T18:07:52",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "codex",
+        "run": "r_cef6510b3b",
+        "secs": 0.13
+      },
+      {
+        "at": "2026-12-04T18:07:52",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "codex",
+        "run": "r_d4b4d8e3da",
+        "secs": 0.11
+      },
+      {
+        "at": "2026-12-04T18:07:52",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "codex",
+        "run": "r_842b0d1c35",
+        "secs": 0.25
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 1,
+    "reliability": {
+      "ok": 7,
+      "total": 7
+    },
+    "route": "codex",
+    "run": "r_842b0d1c35",
+    "secs": 0.25,
+    "total": 1
+  }
+}

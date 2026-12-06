@@ -1,0 +1,9 @@
+id: ai-video-generation-public
+title: "AI video generation (public packs)"
+category: video-media
+category_title: "Video & media"
+visibility: public-approved
+owner: waleed
+description: "Public packs from the ai-video-generation space: 1 complete public packs."
+license: MIT
+env: [HIGGSFIELD_API_KEY, VAST_API_KEY]

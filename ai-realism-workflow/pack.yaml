@@ -1,0 +1,38 @@
+name: ai-realism-workflow
+version: 1.0.0
+category: video-media
+summary: "Asset-first AI ad workflow: approved character/location/prop sheets -> timed scene prompts with blocking -> several takes -> edit (Soul Cinema, Seedream, Seedance)."
+needs: {env: [VAST_API_KEY, HIGGSFIELD_API_KEY], tools: []}
+tested_with: [claude-opus-4, gpt-5]
+license: proprietary
+rights: "Our own written spec and code; the method is summarized from a public tutorial (credited in source.md)."
+status: tested
+public_candidate: true
+routes:
+  - id: codex
+    cost: subscription
+    run: "~/gen-image.sh \"prompt\" out.png   # or code/gen-image.sh; -i ref.png for edits"
+    needs: {tools: [codex], env: []}
+    note: "Codex built-in image_gen on the ChatGPT plan; no OPENAI_API_KEY"
+  - id: vast-wan22
+    cost: paid
+    run: "ComfyUI + Wan 2.2 14B i2v fp8 + lightx2v 4-step on a Vast GPU (see wan pack)"
+    needs: {tools: [python3], env: [VAST_API_KEY], machine: vast-gpu}
+    note: "self-hosted on a rented GPU: measured ~USD 0.0014/s (RTX 4090, 480p); LTX-2 distilled ~0.0013/s; destroy the box after"
+  - id: higgsfield
+    cost: paid
+    needs: {tools: [curl], env: [HIGGSFIELD_API_KEY]}
+    note: "Soul Cinema / Seedream / Seedance as in the tutorial"
+sources: ["cherry:video-ai-realism-workflow"]
+level: L0
+outcome_id: "ai-realism-workflow"
+outcome: "Asset-first AI ad workflow: approved character/location/prop sheets -> timed scene prompts with blocking -> several takes -> edit (Soul Cinema, Seedream, Seedance)."
+inputs: "see spec/SPEC.md Steps"
+tools: "none"
+compute: hosted
+domain_knowledge: "spec/SPEC.md + spec/source.md"
+evidence: "none yet"
+compatibility: "macOS 15+ (author machine); others untested"
+paid_required: false
+own_route: none
+authored_by: agent:content
